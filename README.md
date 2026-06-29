@@ -1,4 +1,7 @@
-## Hi there 👋
+<h1 align="center">Hi 👋  I'm Alaister</h1>
+<h3 align="center">A computer science student and passionate software engineer 🚀</h3>
+
+<h3 align="center">Hi 👋 I'm a programming enthusiastr 🚀</h3>
 
 <!--
 **pschoudry/pschoudry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
